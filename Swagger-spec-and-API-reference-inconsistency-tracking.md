@@ -1,6 +1,6 @@
-Model | Field |API Reference | Swagger spec
--|-|-|-
-PresenceEvent | extensionId | string | int
+Model | Field |API Reference | Swagger spec | Applied?
+-|-|-|-|-
+PresenceEvent | extensionId | string | integer | Yes
 
 
 ## Note
